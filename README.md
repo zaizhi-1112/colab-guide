@@ -21,7 +21,9 @@
 
 在本机选 Blender 工程、看进度，让 Colab 的显卡渲染。比如，用 GPT 构思镜头或生成脚本，再交给电脑上的 Codex、使用 Gemini 的 Google Antigravity（反重力）、Claude Code 等 Agent。完成授权后，可通过 [Colab CLI](https://developers.googleblog.com/introducing-the-google-colab-cli/) 或在兼容的客户端使用 [Colab MCP](https://developers.googleblog.com/announcing-the-colab-mcp-server-connect-any-ai-agent-to-google-colab/) 连接云端。
 
-本仓库提供教程和提示词，控制台需另行搭建。请自己完成登录，别把密码或令牌贴给 Agent。
+![闯子勇闯AGI 的 Colab 渲染控制台，显示显卡选择、运行时和最近任务](render-console.png)
+
+图里的 G4 是偏好，成功完成空场景测试的那次用的是 L4。具体分配看当时的供应。本仓库提供教程和示例图，控制台需另行搭建。请自己完成登录，别把密码或令牌贴给 Agent。
 
 ### 可直接复制的提示词
 

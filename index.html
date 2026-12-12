@@ -399,6 +399,13 @@ h2,h3,.course h3,.shelf h2,#chapters h2{letter-spacing:-.018em}
 #viewer.zoom img{width:auto;max-height:none;cursor:zoom-out}#viewer img{cursor:zoom-in}
 @media(max-width:870px){.agent-flex{grid-template-columns:1fr;gap:8px}#agent{padding:22px}.brief{padding:18px}}
 @media(max-width:550px){#agent{padding:20px 16px;margin-top:32px;border-radius:22px}.agent-flex p,.agent-flex figcaption{font-size:14px}.agent-flex figcaption{font-size:13px}#promptText{font-size:14px}.brief h3{font-size:17px}.brief{padding:14px}}
+
+nav .xpost{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;min-height:40px}
+nav .xpost svg{width:20px;height:20px}
+@media(max-width:790px){nav .xpost span{display:none}nav .xpost{justify-content:center;min-width:30px;padding:0 3px}}
+@media(max-width:700px){nav{gap:8px}nav .repo{justify-content:center;min-width:30px}}
+@media(max-width:390px){nav{gap:4px}nav .xpost,nav .repo{min-width:28px}nav .btn.dark{padding-inline:10px}}
+@media(max-width:346px){nav .btn.dark svg{display:none}}
 </style>
 </head>
 <body id="top">
@@ -463,7 +470,7 @@ h2,h3,.course h3,.shelf h2,#chapters h2{letter-spacing:-.018em}
 </svg>
 <header><div class="wrap bar">
 <a href="#top" class="brand"><svg aria-hidden="true"><use href="#puff"/></svg>闯子勇闯<span>AGI</span></a>
-<nav aria-label="教程导航"><a href="#catalog">教程目录</a><a href="#faq">常见问题</a><a class="repo" href="https://github.com/zaizhi-1112/colab-guide" aria-label="闯子勇闯AGI 的 Colab 教程仓库"><svg><use href="#git"/></svg><span>GitHub</span></a><a class="btn dark" href="https://colab.research.google.com/?hl=zh-cn">打开 Colab <svg><use href="#up"/></svg></a></nav>
+<nav aria-label="教程导航"><a href="#catalog">教程目录</a><a href="#faq">常见问题</a><a class="xpost" href="https://x.com/zaizhi1112/status/2131768750320103921" target="_blank" rel="noopener noreferrer" aria-label="在 X 查看闯子勇闯AGI 的帖子原文" title="X 帖子原文"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M2 2h6.35l5.2 7.03L19.65 2h2.21l-7.31 8.4L23 22h-6.4l-5.66-7.69L4.24 22H2.02l7.92-9.06L2 2Zm3.25 1.65 12.2 16.7h2.3L7.53 3.65Z"/></svg><span>帖子原文</span></a><a class="repo" href="https://github.com/zaizhi-1112/colab-guide" aria-label="闯子勇闯AGI 的 Colab 教程仓库"><svg><use href="#git"/></svg><span>GitHub</span></a><a class="btn dark" href="https://colab.research.google.com/?hl=zh-cn">打开 Colab <svg><use href="#up"/></svg></a></nav>
 </div></header>
 <main>
 <div id="landing">
